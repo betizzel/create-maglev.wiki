@@ -10,6 +10,18 @@ Create: Maglev adds electric railways to Create on Minecraft 1.20.1 (Fabric). Yo
 
 Numbers on these pages are the defaults. Server owners can change them; see [Configuration](https://github.com/betizzel/create-maglev/wiki/Configuration).
 
+## Download and install
+
+Download the jar from the [latest release](https://github.com/betizzel/create-maglev/releases/latest) and put it in your `mods` folder, replacing any older Create: Maglev jar. Back up your worlds first. On a server, install it on the server and on every player's game.
+
+| You also need | Tested version |
+| --- | --- |
+| Minecraft with Fabric Loader | 1.20.1, Loader 0.19.5 |
+| Fabric API | 0.92.6+1.20.1 |
+| Create (Fabric) | 6.0.8.1 |
+| Create: New Age | 1.2.0 |
+| Forge Config API Port | 8.0.2 (Create needs it too) |
+
 ## How trains are powered
 
 A Create: Maglev train carries no fuel and no battery. Its power comes from the line, like a real railway's overhead wire or third rail.
